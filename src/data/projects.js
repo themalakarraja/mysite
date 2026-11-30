@@ -1,3 +1,5 @@
+import getAssetUrl from "../utils/assetHelper";
+
 const projects = [
     {
         project_title: "Vision Anatomy",
@@ -30,10 +32,10 @@ const projects = [
             }
         ],
         project_media: [
-            "/projects/vision_anatomy/0.mp4",
-            "/projects/vision_anatomy/1.jpg",
-            "/projects/vision_anatomy/2.jpg",
-            "/projects/vision_anatomy/3.jpg"
+            getAssetUrl("/projects/vision_anatomy/0.mp4"),
+            getAssetUrl("/projects/vision_anatomy/1.jpg"),
+            getAssetUrl("/projects/vision_anatomy/2.jpg"),
+            getAssetUrl("/projects/vision_anatomy/3.jpg")
         ]
     },
     {
@@ -67,8 +69,8 @@ const projects = [
             }
         ],
         project_media: [
-            "/projects/vr_surgical_simulation/total_ankle_replacement.mp4",
-            "/projects/vr_surgical_simulation/fibula_flap.mp4"
+            getAssetUrl("/projects/vr_surgical_simulation/total_ankle_replacement.mp4"),
+            getAssetUrl("/projects/vr_surgical_simulation/fibula_flap.mp4")
         ]
     },
     {
@@ -96,7 +98,7 @@ const projects = [
         tools: ["Unity3D", "Meta Quest", "Mixed Reality", "Hand Tracking"],
         links: [],
         project_media: [
-            "/projects/mr_assisted_surgery_prototype/SPARSH-Hospital-Hennur-Road.mp4"
+            getAssetUrl("/projects/mr_assisted_surgery_prototype/SPARSH-Hospital-Hennur-Road.mp4")
         ]
     },
     {
@@ -119,8 +121,8 @@ const projects = [
         tools: ["Computer Vision", "OpenCV", "Deep Learning", "YOLOv5"],
         links: [],
         project_media: [
-            "/projects/face_mask_detection/1.mp4",
-            "/projects/face_mask_detection/2.mp4"
+            getAssetUrl("/projects/face_mask_detection/1.mp4"),
+            getAssetUrl("/projects/face_mask_detection/2.mp4")
         ]
     },
     {
@@ -154,8 +156,8 @@ const projects = [
             }
         ],
         project_media: [
-            "/projects/sooperpark/SooperparK-Sayajibaug-Vadodara.mp4",
-            "/projects/sooperpark/SooperparK-AR-park.mp4"
+            getAssetUrl("/projects/sooperpark/SooperparK-Sayajibaug-Vadodara.mp4"),
+            getAssetUrl("/projects/sooperpark/SooperparK-AR-park.mp4")
         ]
     },
     {
@@ -194,7 +196,7 @@ const projects = [
             }
         ],
         project_media: [
-            "/projects/vuexr/brand_logo.png"
+            getAssetUrl("/projects/vuexr/brand_logo.png")
         ]
     }
 ];
